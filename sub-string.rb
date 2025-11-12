@@ -1,4 +1,5 @@
 def substrings(word, dictionary)
+  word.downcase!
   h = Hash.new(0)
   dictionary.each do |substring|
     if word.include?(substring)
